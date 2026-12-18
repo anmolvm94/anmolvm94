@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Anmol
 - 👀 I’m a curious techno-optimist
-- 💞️ I'm into consumer apps, delightful UI & finance X AI
+- 💞️ I'm into consumer apps, delightful UI & responsible AI
 - 📫 How to reach me anmolverma387@gmail.com 
 - 😄 Pronouns: She/her
 - ⚡ I love music, beautifully written prose & long-bike rides
